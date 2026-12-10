@@ -91,7 +91,7 @@ Aquí se documentan los laboratorios, avances, resultados y la presentación de 
 - **Nombre completo:** Nirvana Ceron
 - **Carrera:** 
 - **Correo institucional:** 
-- **Usuario de GitHub:** 
+- **Usuario de GitHub:** [usuariogithub](https://github.com/usuariogithub)
 - **Rol en el equipo:** 
 - **Intereses:** 
 - **Descripción breve:**  
