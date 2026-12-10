@@ -1,0 +1,256 @@
+Global Integer j
+Global Integer i
+Function main 'el lenguaje es  SPEL+
+	'en el robot real SIEMPRE es con low power
+	Motor On
+	Power Low
+	Accel 100, 100 'aceleracion, deaceleracion
+	Pallet 2, ProyectoPalletO, ProyectoPalletX, ProyectoPalletY, 5, 6
+	Speed 100
+	Home
+	Jump Pallet(2, 1)
+	Call Egg
+	Jump Pallet(2, 9)
+	Call NEgg
+	'desplazamiento
+	Jump Pallet(2, 30)
+	Call Egg
+	Jump Pallet(2, 22)
+	Call NEgg
+	'desplazamiento
+	Jump Pallet(2, 9)
+	Call Egg
+	Jump Pallet(2, 5)
+	Call NEgg
+	Jump Pallet(2, 22)
+	Call Egg
+	Jump Pallet(2, 26)
+	Call NEgg
+	Jump Pallet(2, 5)
+	Call Egg
+	Jump Pallet(2, 18)
+	Call NEgg
+	Jump Pallet(2, 26)
+	Call Egg
+	Jump Pallet(2, 13)
+	Call NEgg
+	Jump Pallet(2, 18)
+	Call Egg
+	Jump Pallet(2, 29)
+	Call NEgg
+	Jump Pallet(2, 13)
+	Call Egg
+	Jump Pallet(2, 2)
+	Call NEgg
+	Jump Pallet(2, 29)
+	Call Egg
+	Jump Pallet(2, 21)
+	Call NEgg
+	Jump Pallet(2, 2)
+	Call Egg
+	Jump Pallet(2, 10)
+	Call NEgg
+	Jump Pallet(2, 21)
+	Call Egg
+	Jump Pallet(2, 25)
+	Call NEgg
+	Jump Pallet(2, 10)
+	Call Egg
+	Jump Pallet(2, 6)
+	Call NEgg
+	Jump Pallet(2, 25)
+	Call Egg
+	Jump Pallet(2, 14)
+	Call NEgg
+	Jump Pallet(2, 6)
+	Call Egg
+	Jump Pallet(2, 17)
+	Call NEgg
+	Jump Pallet(2, 14)
+	Call Egg
+	Jump Pallet(2, 22)
+	Call NEgg
+	Jump Pallet(2, 17)
+	Call Egg
+	Jump Pallet(2, 9)
+	Call NEgg
+	Jump Pallet(2, 22)
+	Call Egg
+	Jump Pallet(2, 30)
+	Call NEgg
+	Jump Pallet(2, 9)
+	Call Egg
+	Jump Pallet(2, 1)
+	Call NEgg
+	Jump Pallet(2, 30)
+	Call Egg
+	Jump Pallet(2, 17)
+	Call NEgg
+	Jump Pallet(2, 1)
+	Call Egg
+	Jump Pallet(2, 14)
+	Call NEgg
+	Jump Pallet(2, 17)
+	Call Egg
+	Jump Pallet(2, 6)
+	Call NEgg
+	Jump Pallet(2, 14)
+	Call Egg
+	Jump Pallet(2, 25)
+	Call NEgg
+	Jump Pallet(2, 6)
+	Call Egg
+	Jump Pallet(2, 10)
+	Call NEgg
+	Jump Pallet(2, 25)
+	Call Egg
+	Jump Pallet(2, 21)
+	Call NEgg
+	Jump Pallet(2, 10)
+	Call Egg
+	Jump Pallet(2, 2)
+	Call NEgg
+	Jump Pallet(2, 21)
+	Call Egg
+	Jump Pallet(2, 29)
+	Call NEgg
+	Jump Pallet(2, 2)
+	Call Egg
+	Jump Pallet(2, 13)
+	Call NEgg
+	Jump Pallet(2, 29)
+	Call Egg
+	Jump Pallet(2, 18)
+	Call NEgg
+	Jump Pallet(2, 13)
+	Call Egg
+	Jump Pallet(2, 26)
+	Call NEgg
+	Jump Pallet(2, 18)
+	Call Egg
+	Jump Pallet(2, 5)
+	Call NEgg
+	Jump Pallet(2, 26)
+	Call Egg
+	Jump Pallet(2, 15)
+	Call NEgg
+	Jump Pallet(2, 5)
+	Call Egg
+	Jump Pallet(2, 16)
+	Call NEgg
+	Jump Pallet(2, 15)
+	Call Egg
+	Jump Pallet(2, 23)
+	Call NEgg
+	Jump Pallet(2, 16)
+	Call Egg
+	Jump Pallet(2, 8)
+	Call NEgg
+	Jump Pallet(2, 23)
+	Call Egg
+	Jump Pallet(2, 27)
+	Call NEgg
+	Jump Pallet(2, 8)
+	Call Egg
+	Jump Pallet(2, 4)
+	Call NEgg
+	Jump Pallet(2, 27)
+	Call Egg
+	Jump Pallet(2, 19)
+	Call NEgg
+	Jump Pallet(2, 4)
+	Call Egg
+	Jump Pallet(2, 12)
+	Call NEgg
+	Jump Pallet(2, 19)
+	Call Egg
+	Jump Pallet(2, 8)
+	Call NEgg
+	Jump Pallet(2, 12)
+	Call Egg
+	Jump Pallet(2, 23)
+	Call NEgg
+	Jump Pallet(2, 8)
+	Call Egg
+	Jump Pallet(2, 4)
+	Call NEgg
+	Jump Pallet(2, 23)
+	Call Egg
+	Jump Pallet(2, 27)
+	Call NEgg
+	Jump Pallet(2, 4)
+	Call Egg
+	Jump Pallet(2, 12)
+	Call NEgg
+	Jump Pallet(2, 27)
+	Call Egg
+	Jump Pallet(2, 19)
+	Call NEgg
+	Jump Pallet(2, 12)
+	Call Egg
+	Jump Pallet(2, 16)
+	Call NEgg
+	Jump Pallet(2, 19)
+	Call Egg
+	Jump Pallet(2, 15)
+	Call NEgg
+	Jump Pallet(2, 16)
+	Call Egg
+	Jump Pallet(2, 24)
+	Call NEgg
+	Jump Pallet(2, 15)
+	Call Egg
+	Jump Pallet(2, 7)
+	Call NEgg
+	Jump Pallet(2, 24)
+	Call Egg
+	Jump Pallet(2, 28)
+	Call NEgg
+	Jump Pallet(2, 7)
+	Call Egg
+	Jump Pallet(2, 3)
+	Call NEgg
+	Jump Pallet(2, 28)
+	Call Egg
+	Jump Pallet(2, 20)
+	Call NEgg
+	Jump Pallet(2, 3)
+	Call Egg
+	Jump Pallet(2, 11)
+	Call NEgg
+	Jump Pallet(2, 20)
+	Call Egg
+	Jump Pallet(2, 7)
+	Call NEgg
+	Jump Pallet(2, 11)
+	Call Egg
+	Jump Pallet(2, 24)
+	Call NEgg
+	Jump Pallet(2, 7)
+	Call Egg
+	Jump Pallet(2, 3)
+	Call NEgg
+	Jump Pallet(2, 24)
+	Call Egg
+	Jump Pallet(2, 28)
+	Call NEgg
+	Jump Pallet(2, 3)
+	Call Egg
+	Jump Pallet(2, 11)
+	Call NEgg
+	Jump Pallet(2, 28)
+	Call Egg
+	Jump Pallet(2, 20)
+	Call NEgg
+	Home
+Fend
+Function Egg
+	Wait 1
+	On Do_09
+	Wait 1
+Fend
+Function NEgg
+	Wait 1
+	Off Do_09
+	Wait 1
+Fend
