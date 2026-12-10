@@ -61,10 +61,9 @@ Aquí se documentan los laboratorios, avances, resultados y la presentación de 
 - **Carrera:** Ingeniería Mecatrónica
 - **Correo institucional:** aleramirezgo@unal.edu.co
 - **Usuario de GitHub:** [usuariogithub](https://github.com/aleramirezgo)
-- **Rol en el equipo:** Documentacion.
+- **Rol en el equipo:** Documentación, programacion.
 - **Intereses:** Impresion 3D, control de robots.
-- **Descripción breve:**  
-  E
+- **Descripción breve:**  Estudiante de ingeniería mecatrónica con interés en procesos de manufactura aditiva y robótica.
 
 ---
 
