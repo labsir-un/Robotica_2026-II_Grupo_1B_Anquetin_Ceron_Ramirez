@@ -21,9 +21,9 @@ En términos generales, la principal diferencia entre estos tres manipuladores r
 Home 
 
 
-### Movimientos Manuales del Robot
+### Movimientos Manuales del Robot EPSON RC+ 7.0
 
-Los mov
+Para este robot no hay un Teach Pendant en la universidad, asi que lo que se uso para la mayoria de las acciones del robot es un computador de escritorio (el boton de emergencia si es independiente y sigue la misma funcionalidad de los robots mostrados hasta ahora). Dentro del propo computador los que se hace es manejar el robot desde el simulador 
 
 ### Niveles de velocidad y su identificacion
 
