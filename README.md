@@ -60,7 +60,7 @@ Aquí se documentan los laboratorios, avances, resultados y la presentación de 
 - **Nombre completo:** Alejandro Ramirez Gomez
 - **Carrera:** Ingeniería Mecatrónica
 - **Correo institucional:** aleramirezgo@unal.edu.co
-- **Usuario de GitHub:** [usuariogithub](https://github.com/aleramirezgo)
+- **Usuario de GitHub:** [aleramirezgo](https://github.com/aleramirezgo)
 - **Rol en el equipo:** Documentación, programacion.
 - **Intereses:** Impresion 3D, control de robots.
 - **Descripción breve:**  Estudiante de ingeniería mecatrónica con interés en procesos de manufactura aditiva y robótica.
