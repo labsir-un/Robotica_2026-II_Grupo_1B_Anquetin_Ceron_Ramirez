@@ -1,6 +1,6 @@
 ### Comparacion de robots
 
-| Característica | Motoman MH6 | ABB IRB140 | EPSON T3-401S.|
+| Característica | Motoman MH6 | ABB IRB140 | EPSON T3-401S|
 | ------------- | ------------- | ------------- | ------------- |
 | Fabricante | Yaskawa | ABB | Epson |
 | Tipo de robot | Articulado | Articulado | SCARA |
@@ -9,6 +9,7 @@
 | Alcance horizontal | 1422 mm | 810 mm | 400 mm |
 | Repetibilidad | ±0,08 mm | ±0,03 mm | ± 0,02 mm |
 | Masa | 130 kg | 98 kg | 16 kg|
+| Velocidad maxima | 22500 mm/s | 200-610 grados/s | 3700 mm/s|
 
 Los manipuladores industriales EPSON T3-401S, Yaskawa Motoman MH6 y ABB IRB140 presentan diferentes configuraciones mecánicas que determinan sus capacidades y aplicaciones dentro de la industria. El EPSON T3-401S, al ser un robot tipo SCARA, está orientado principalmente a tareas de ensamblaje, clasificación y manipulación de objetos que requieren movimientos rápidos y precisos en un espacio de trabajo reducido. En contraste los robots Motoman MH6 y ABB IRB140 poseen configuraciones articuladas de seis grados de libertad, lo que les proporciona mayor flexibilidad para realizar movimientos y orientaciones en el espacio tridimensional. Estas características los hacen adecuados para aplicaciones industriales más variadas, como manipulación de materiales, soldadura, procesado y ensamblaje.
 
