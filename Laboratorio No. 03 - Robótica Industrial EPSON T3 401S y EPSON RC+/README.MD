@@ -15,6 +15,10 @@ Los manipuladores industriales EPSON T3-401S, Yaskawa Motoman MH6 y ABB IRB140 p
 
 ### Posiciones de Home
 
+<div align="center">
+  <img width="285" height="337" alt="aleramirezgo" alt="Posicion del robot, tomada del simulador" src="./epsonHome.png" />
+</div>
+
 El robot EPSON T3-401S tiene una posición de reposo inicialmente, aunque esta puede ser editada por el usuario. En esta posición todos los valores q están en 0, lo que deja el manipulador completamente al frente (q1=q2=q4=0) y el único actuador prismático en su posición mas alta (q3=0).
 
 ### Movimientos Manuales del Robot EPSON RC+ 7.0
