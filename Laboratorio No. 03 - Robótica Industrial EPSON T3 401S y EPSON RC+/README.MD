@@ -25,14 +25,24 @@ El robot EPSON T3-401S tiene una posición de reposo inicialmente, aunque esta p
 
 Para este robot no hay un Teach Pendant en la universidad, asi que lo que se uso para la mayoria de las acciones del robot es un computador de escritorio (el boton de emergencia si es independiente y sigue la misma funcionalidad de los robots mostrados hasta ahora). Dentro del propio computador los que se hace es manejar el robot desde el simulador con 2 opciones: Ya sea pasando comandos individuales via SPEL+ o usando los controles manuales/jog o el panel de operación del robot para desplazar los ejes o el TCP.
 
+En el modo articular (Joint), es posible controlar individualmente cada una de las cuatro articulaciones del manipulador (J1, J2, J3 y J4), modificando sus posiciones mediante desplazamientos positivos o negativos. Por otro lado, en el modo cartesiano (World), el elemento terminal se desplaza respecto al sistema de coordenadas de referencia, permitiendo realizar traslaciones en los ejes X, Y y Z, así como rotaciones alrededor del eje vertical U.
+
 ### Niveles de velocidad y su identificacion
 
-### Funcionalidades principales y comunicación EPSON RC+ 7.0
+Tanto para simulación como para implementación había 2  maneras de controlar la velocidad colocando la velocidad especifica dentro del código para el robot (via comandos Accel y Speed) y colocando la ejecución en modo de baja potencia para garantizar que no se salga a velocidades altas.
+
+### Funcionalidades principales y comunicación via EPSON RC+ 7.0
+
+EPSON RC+ 7.0 es un entorno de desarrollo diseñado para la configuración, programación, simulación y operación de los manipuladores industriales Epson. Entre sus principales funcionalidades se encuentran la creación y edición de programas mediante el lenguaje SPEL+, la definición de posiciones, el control manual del robot dentro y fuera de la simulacion (mientras exista una conexion adecuada), la configuración de parámetros de operación y la ejecución de rutinas automatizadas.
+
+La comunicación entre el computador y el manipulador se establece mediante una conexión USB con el controlador del robot a falta de un teach pendant. A través de esta conexión, el software permite transferir programas, enviar instrucciones de control y supervisar el estado del manipulador.
 
 ###Diagrama de flujo
 
+Usar un for para los movimientos del brazo podría ser posible, pero a medida que se creaba el patrón no se encontró un patron matemático claro en los movimientos de los huevos, o al menos no un patrón que se pudiera trasladar a un for , por lo que el código no esta bien optimizado en ese aspecto, y los movimientos están puestos uno por uno. Lo que si se logro pasar a funcion es la carga y liberación de los huevos
+
 ### Codigo de la simulacion
-El codigo fue subido de forma independiente como "lab3.txt".
+El código fue subido de forma independiente como "lab3.txt", adjunto tambien va la version preliminar del archivo, la mayor diferencia entre este y el final es la localizacion del pallet, ya que ese tuvo que ajustarse para que entrara en el espacio de trabajo del robot real.
 ### Video de simulación y prueba
 Link del video de demostracion: [PENDIENTE]
 
