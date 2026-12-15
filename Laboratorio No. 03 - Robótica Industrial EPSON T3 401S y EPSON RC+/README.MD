@@ -44,5 +44,5 @@ Usar un for para los movimientos del brazo podría ser posible, pero a medida qu
 ### Codigo de la simulacion
 El código fue subido de forma independiente como "lab3.txt", adjunto tambien va la version preliminar del archivo, la mayor diferencia entre este y el final es la localizacion del pallet, ya que ese tuvo que ajustarse para que entrara en el espacio de trabajo del robot real.
 ### Video de simulación y prueba
-Link del video de demostracion: [PENDIENTE]
+Link del video de demostracion: https://drive.google.com/drive/folders/1Ss0B2e5-F-fM8sR9ai5sdrOy_vKaVk-J
 
