@@ -78,19 +78,13 @@ Para la medicion de las dimensiones del brazo se hicieron medidas directas sobre
 | Distancia hasta el TCP | 113 mm |
 | Dimensiones de la pinza | 28 mm |
 
-Se incluye el siguiente diagrama geométrico para representar las dimensiones, los ejes articulares y los sistemas coordenados utilizados.
-
-**Diagrama geométrico:** 
-
-![Diagrama geométrico del robot](images/diagrama_geometrico.png)
+Se incluye la siguiente fotografia del motor para demostrar como se tomaron las medidas:
 
 ### Actividad 4. Movimiento individual de articulaciones
 
-Se desarrolla un programa que permite seleccionar una articulación y establecer su posición angular de manera independiente.
+Es en este punto donde se empezaron a encontrar problemas, algunos nacidos de WSL, otros por la diferencia entre el modelo disponible para RViz2. 
 
-Se realizan pruebas sobre la base, el hombro, el codo, la muñeca y la pinza, enviando al menos tres posiciones diferentes para cada una. Después de cada prueba, el robot regresa a su posición de referencia.
-
-Esta actividad permite comprender la relación entre los valores articulares enviados desde el programa y el movimiento observado físicamente en el manipulador y en RViz.
+En primer lugar el ensamble del codigo no fue del todo confiable, gracias a la instalacion de VSC para Ubuntu 26.04 via WSL se logro obtener lo mas parecido a un navegador de archivos disponible para 
 
 ### Actividad 5. Calibración de cero y error articular
 
@@ -294,71 +288,10 @@ También se incorporan los resultados de los modelos de cinemática directa e in
 
 ## 7. Conclusiones
 
-El desarrollo de este laboratorio permite integrar los conceptos fundamentales de robótica y control de manipuladores mediante la implementación de diferentes estrategias de movimiento sobre el Phantom X Pincher X100.
+Alejandro: Este es el proyecto con mayor libertad, para bien y para mal. Tener a ROS2 como soporte es una gran forma de hacer que cada computador pueda tener la capacidad de simular y operar los Phantom con gran detalle, y poder transportarlos permite un mayor tiempo de operacion sin la necesidad de depender de las practicas libres; pero a cambio es necesario teer un gran dominio de los temas del curso y conocimiento tecnico mas alla del mismo solo para poder entregar los requisitos minimos del laboratorio.
 
-La identificación de las articulaciones y la medición de la geometría constituyen la base para comprender la estructura del robot y desarrollar los modelos matemáticos necesarios para controlar su posición y orientación.
+Fue divertido :)
 
-Por otra parte, las pruebas de movimiento individual, simultáneo y secuencial permiten observar las diferencias entre las distintas estrategias de control y comprender la importancia de coordinar adecuadamente las articulaciones.
-
-Los procesos de calibración y determinación de límites seguros muestran la necesidad de considerar las características físicas de los servomotores y las restricciones mecánicas del manipulador antes de ejecutar cualquier trayectoria.
-
-La implementación de interpolaciones y movimientos sinusoidales permite estudiar la generación de trayectorias y la respuesta de las articulaciones ante diferentes referencias de movimiento.
-
-Finalmente, los modelos de cinemática directa e inversa permiten relacionar el espacio articular con el espacio cartesiano, proporcionando las herramientas necesarias para desarrollar aplicaciones más complejas, como el almacenamiento de poses, el trazado de figuras y la ejecución de coreografías.
-
-**Conclusión individual 1:** [Agregar reflexión personal sobre los conocimientos adquiridos, las dificultades encontradas y los resultados obtenidos].
-
-**Conclusión individual 2:** [Agregar reflexión personal del segundo integrante].
-
-## 8. Ejecución del proyecto
-
-Para ejecutar los programas desarrollados se debe contar con Ubuntu 26.04 LTS y ROS 2 Lyrical Luth correctamente instalados y configurados.
-
-Primero, se debe ingresar al espacio de trabajo del proyecto y compilar los paquetes:
-
-```bash
-cd ~/ros2_ws
-colcon build
-```
-
-Posteriormente, se carga el entorno de trabajo:
-
-```bash
-source install/setup.bash
-```
-
-Finalmente, se ejecutan los nodos correspondientes a cada actividad mediante los comandos `ros2 run` o `ros2 launch`, según la configuración de los paquetes desarrollados.
-
-**Nota:** Los nombres de los paquetes, ejecutables y archivos de lanzamiento deben ajustarse a la estructura real del repositorio.
-
-## 9. Consideraciones de seguridad
-
-Durante las pruebas se tienen en cuenta las siguientes recomendaciones:
-
-- Verificar que el robot se encuentre en una posición segura antes de iniciar cualquier movimiento.
-- Respetar los límites articulares definidos experimentalmente.
-- Utilizar trayectorias interpoladas para movimientos de gran amplitud.
-- Verificar las configuraciones en RViz antes de ejecutarlas en el robot físico.
-- No sujetar ni bloquear manualmente el manipulador mientras los servomotores estén energizados.
-- Comprobar que las trayectorias programadas no generen movimientos que puedan comprometer la integridad del robot.
-
-## 10. Entrega
-
-El repositorio contiene los archivos necesarios para documentar y reproducir el desarrollo del laboratorio, incluyendo:
-
-- Descripción de la solución implementada.
-- Diagramas de flujo de las acciones del robot.
-- Código fuente de las actividades.
-- Plano de planta.
-- Desarrollo matemático de la cinemática directa e inversa.
-- Gráficas de calibración, interpolación y trayectoria sinusoidal.
-- Videos de las pruebas experimentales.
-- Video completo de la coreografía robótica.
-- Conclusiones individuales de los integrantes.
-
-Los videos deben comenzar con la introducción oficial del laboratorio LabSIR.
-
-Se excluyen del repositorio las carpetas `build`, `install` y `log`, ya que corresponden a archivos generados durante el proceso de compilación y ejecución de ROS 2.
 
 ---
 
