@@ -80,6 +80,10 @@ Para la medicion de las dimensiones del brazo se hicieron medidas directas sobre
 
 Se incluye la siguiente fotografia del motor para demostrar como se tomaron las medidas:
 
+<div align="center">
+  <img width="285" height="337" alt="aleramirezgo" alt="Posicion del robot, tomada del simulador" src=".Home.png" />
+</div>
+
 ### Actividad 4. Movimiento individual de articulaciones
 
 Es en este punto donde se empezaron a encontrar problemas, algunos nacidos de WSL, otros por la diferencia entre el modelo disponible para RViz2. 
