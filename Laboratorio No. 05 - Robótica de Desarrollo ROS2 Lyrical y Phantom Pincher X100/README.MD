@@ -34,9 +34,8 @@ Para el desarrollo de las actividades se utilizan las siguientes herramientas:
 
 Para el desarrollo de la práctica se toman como referencia los siguientes repositorios proporcionados en la guía:
 
-- [Visualización y control Phantom X Pincher X100 con ROS 2](https://github.com/labsir-un/Robotica_2026-II_PhantomX_Pincher_X100_ROS2_Lyrical)
-- [Kit Phantom X Pincher para ROS 2](https://github.com/labsir-un/KIT_Phantom_X_Pincher_ROS2.git)
-- [Modelos tridimensionales del robot](https://github.com/labsir-un/3DModels_KIT_Phantom_Pincher_X100.git)
+- [Instalacion general de ROS 2](https://github.com/labsir-un/Robotica_2026-II_Arquitectura_Funcionamiento_ROS2_Graph)
+- [Visualización y control Phantom X Pincher X100 con ROS 2, Modelos tridimensionales del robot](https://github.com/labsir-un/Robotica_2026-II_PhantomX_Pincher_X100_ROS2_Lyrical)
 
 Estos repositorios proporcionan los recursos necesarios para visualizar el manipulador, establecer la comunicación con sus servomotores y consultar su geometría.
 
@@ -44,7 +43,8 @@ Estos repositorios proporcionan los recursos necesarios para visualizar el manip
 
 ### Actividad 1. Preparación del robot
 
-Inicialmente se realiza la preparación del entorno de trabajo y del manipulador. Se verifica la conexión de los servomotores, la alimentación eléctrica y la comunicación con el sistema de control.
+La instalacion y preparacion del robot siguen el procedimiento dado en clase, con la excepcion de no usar la Rasperry Pi o los componenetes dados para vision de maqia, ya que estos no  tienen nada que ver con este laboratorio y solo servirian para limitar el espacion de trabajo disponible para el robot. Para la verificacion del funcionamiento de los motores se uso Wizard proporcionado por dynamixel
+
 
 Posteriormente, se ejecutan los nodos necesarios para visualizar el robot en RViz. Esta etapa permite comprobar que el modelo virtual corresponde con la configuración física del manipulador y que las articulaciones responden correctamente a las instrucciones de control.
 
@@ -52,43 +52,31 @@ La verificación inicial es importante porque permite identificar posibles probl
 
 ### Actividad 2. Identificación de motores y articulaciones
 
-Se identifican las cinco articulaciones principales del Phantom X Pincher X100: base, hombro, codo, muñeca y pinza.
-
-Para cada una se determina el identificador del servomotor DYNAMIXEL, su posición de referencia, el sentido positivo de movimiento y la función que cumple dentro del manipulador.
-
-Esta identificación permite relacionar las instrucciones enviadas desde el programa con los movimientos físicos del robot.
-
-**Tabla de identificación:**
-
-Para las referencias se va a usar la posicion de home como el punto de comparacion para las direcciones de los servomotores
+Para las referencias se va a usar la posicion de home como el punto de comparacion para las direcciones de los servomotores, el punto de vista es desde la poscion que normalmente seria la de vission de maquina a menos que se indique lo contrario.
 
 | Articulación | ID DYNAMIXEL | Referencia | Sentido positivo | Función |
 |---|---|---|---|---|
-| Base | ID | Referemcia | Sentido positico | Funcion |
-| Base | [Dato] | [Dato] | [Dato] | Movimiento del primer eslabón |
-| Hombro | [Dato] | [Dato] | [Dato] | Movimiento del primer eslabón |
-| Codo | [Dato] | [Dato] | [Dato] | Movimiento del segundo eslabón |
-| Muñeca | [Dato] | [Dato] | [Dato] | Orientación del efector final |
-| Pinza | [Dato] | [Dato] | [Dato] | Apertura y cierre |
+| Base | ID | Refereencia | Sentido positivo | Funcion |
+| Base | 1 | AX-12A | Antihorario | Orientacion del resto del brazo |
+| Hombro | 2 | AX-12A | avanza hacia el soporte | Movimiento del segundo eslabón |
+| Codo | 3 | AX-12A | avanza hacia el soporte | Movimiento del tercer eslabón |
+| Muñeca | 4 | AX-12A | avanza hacia el soporte | Orientación del efector final |
+| Pinza | 5 | AX-12A | Cieera el gripper | Apertura y cierre de gripper |
 
 ### Actividad 3. Medición del robot
 
-En esta actividad se estudia la geometría del manipulador para obtener las dimensiones necesarias en el desarrollo de los modelos cinemáticos.
-
-Las mediciones se realizan utilizando [indicar si se utilizó el robot físico o los modelos STL]. Se consideran la altura de la base, las distancias entre articulaciones consecutivas, las longitudes de los eslabones, la distancia hasta el punto de referencia de la herramienta (TCP) y las dimensiones principales de la pinza.
-
-Estos valores permiten representar matemáticamente la estructura del robot y establecer los sistemas de coordenadas que posteriormente se utilizan en la cinemática.
+Para la medicion de las dimensiones del brazo se hicieron medidas directas sobre el manipulador. Estos valores permiten corroborar la estructura del robot y establecer los sistemas de coordenadas que posteriormente se utilizan en la cinemática.
 
 **Registro de dimensiones:**
 
 | Parámetro | Dimensión |
 |---|---|
-| Altura de la base | [Dato] mm |
-| Longitud del primer eslabón | [Dato] mm |
-| Longitud del segundo eslabón | [Dato] mm |
-| Longitud del tercer eslabón | [Dato] mm |
-| Distancia hasta el TCP | [Dato] mm |
-| Dimensiones de la pinza | [Dato] mm |
+| Altura de la base | 83 mm |
+| Longitud del primer eslabón | 45 mm |
+| Longitud del segundo eslabón | 110 mm |
+| Longitud del tercer eslabón | 105 mm |
+| Distancia hasta el TCP | 113 mm |
+| Dimensiones de la pinza | 28 mm |
 
 Se incluye el siguiente diagrama geométrico para representar las dimensiones, los ejes articulares y los sistemas coordenados utilizados.
 
