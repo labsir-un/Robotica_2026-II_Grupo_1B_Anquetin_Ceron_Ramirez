@@ -13,7 +13,6 @@ A lo largo del laboratorio se implementan movimientos individuales, simultáneos
 - Implementar diferentes estrategias de movimiento articular.
 - Analizar el comportamiento de los servomotores mediante procesos de calibración.
 - Establecer límites seguros para cada articulación.
-- Implementar interpolación lineal y polinómica para la generación de trayectorias.
 - Desarrollar los modelos matemáticos de cinemática directa e inversa.
 - Implementar un sistema de almacenamiento y reproducción de poses.
 - Generar trayectorias cartesianas para el trazado de figuras.
@@ -96,23 +95,13 @@ Sin embargo el mayor problema fue el home de la simulacion, en retrospectiva es 
   <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.png" />
 </div>
 
-Ante esto se decidio pasar del GUI casi por completo, en vez de esto se paso a usar un archivo .py cuyo codigo se va a enviar en forma de .txt para ejecutar tanto este punto como los siguientes (ue existiera el desaparicion ocasional del cursor dentro del GUI y RViz2 tambien es un factor). 
+Ante esto se decidio pasar del GUI casi por completo, en vez de esto se paso a usar un archivo .py cuyo codigo se va a enviar en forma de .txt para ejecutar tanto este punto como los siguientes (ue existiera el desaparicion ocasional del cursor dentro del GUI, RViz2, VSC y demas tambien es un factor). 
 
 ### Actividad 5. Calibración de cero y error articular
 
-Se evalúa la precisión de las articulaciones comparando las posiciones angulares solicitadas con las posiciones reportadas por los servomotores.
-
-Para cada articulación se establecen cinco posiciones de prueba dentro de su rango seguro. Se registran los valores deseados y medidos para calcular el error articular mediante:
-
-\[
-e_q=q_{\text{deseado}}-q_{\text{medido}}
-\]
-
-A partir de estos resultados se determinan el error máximo, el error promedio y el desplazamiento de cero.
-
-La información obtenida permite identificar diferencias entre la referencia utilizada por el programa y el comportamiento real de los servomotores. Con base en ello se implementa la corrección de cero correspondiente.
-
-Se generan gráficas que permiten comparar las posiciones deseadas y medidas para cada articulación.
+<div align="center">
+  <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.png" />
+</div>
 
 ### Actividad 6. Determinación de límites seguros
 
