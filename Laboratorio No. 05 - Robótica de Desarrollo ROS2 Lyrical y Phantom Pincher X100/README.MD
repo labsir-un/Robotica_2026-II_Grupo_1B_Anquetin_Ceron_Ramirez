@@ -2,27 +2,9 @@
 
 ## 1. Introducción
 
-En este laboratorio se trabaja con el manipulador robótico Phantom X Pincher X100, utilizando ROS 2 Lyrical Luth como entorno principal de desarrollo y RViz como herramienta de visualización y verificación del comportamiento del robot.
+En este laboratorio se trabaja con el manipulador robótico Phantom X Pincher X100, utilizando ROS 2 Lyrical como entorno principal de desarrollo via WSL 2 y RViz como herramienta de visualización y verificación del comportamiento del robot.
 
-El propósito de la práctica es comprender el funcionamiento del manipulador desde una perspectiva tanto física como computacional. Para ello, se desarrollan diferentes programas que permiten controlar sus articulaciones, estudiar sus movimientos, identificar sus características geométricas y aplicar los conceptos de cinemática directa e inversa.
-
-A lo largo del laboratorio se implementan movimientos individuales, simultáneos y secuenciales, además de diferentes métodos de interpolación para generar trayectorias más suaves. También se estudian los errores articulares, la calibración de las posiciones de referencia y los límites seguros de operación.
-
-Finalmente, se desarrollan aplicaciones que permiten almacenar y reproducir configuraciones articulares, realizar el trazado de figuras geométricas y ejecutar una coreografía robótica previamente programada.
-
-Todo el desarrollo se realiza utilizando ROS 2 Lyrical Luth, siguiendo las condiciones establecidas en la guía del laboratorio.
-
-### Fundamentos Cinemáticos del Control de Trayectorias
-El modelado y programación de los manipuladores de la línea se sustenta en tres niveles de análisis cinemático:
-
-1. **Cinemática Directa (FKM):** Determina la posición y orientación del efector final (TCP) respecto al sistema de referencia base $\{0\}$ a partir de las coordenadas articulares $q = [q_1, \dots, q_n]^T$, mediante la convención de **Denavit-Hartenberg (D-H)** y el producto de matrices de transformación homogénea:
-   $$^0T_n(q) = {^0A_1}(q_1) \, {^1A_2}(q_2) \cdots {^{n-1}A_n}(q_n) = \begin{bmatrix} ^0R_n & ^0p_n \\ 0^T & 1 \end{bmatrix}$$
-2. **Cinemática Inversa (IKM):** Calcula el vector articular $q$ requerido para alcanzar una pose cartesiana objetivo $(P_{ee}, R_{ee})$. En los robots de 6 GDL con muñeca esférica se aplica el **desacoplo cinemático**: primero se halla el centro de la muñeca $P_c = P_{ee} - d_6 \cdot \vec{a}$ para resolver $(q_1, q_2, q_3)$ geométricamente, y posteriormente se determinan $(q_4, q_5, q_6)$ a partir de la matriz de orientación $^3R_6 = (^0R_3)^T \, {^0R_6}$[cite: 18].
-3. **Cinemática Diferencial y Singularidades:** Relaciona las velocidades articulares $\dot{q}$ con las velocidades lineal y angular del TCP mediante la matriz **Jacobiana** $J(q)$:
-   $$\dot{X} = \begin{bmatrix} \vec{v} \\ \vec{\omega} \end{bmatrix} = J(q)\dot{q}$$
-   Cuando $\det(J(q)) = 0$ (por ejemplo, al alinear los ejes 4 y 6 de la muñeca en el ABB IRB 140), el robot entra en una **configuración singular**, perdiendo grados de libertad instantáneos y generando velocidades articulares elevadas; por ello las trayectorias críticas se validan previamente en simulación[cite: 13, 18, 19].
-
-Además, la definición precisa de sistemas de referencia de herramienta (**TCP / `tooldata`**) y de usuario (**WorkObject / `wobjdata`**) permite calibrar los puntos de recogida, bandejas y *fixtures* de manera modular[cite: 12, 19].
+A lo largo del laboratorio se implementan movimientos individuales, simultáneos y secuenciales de diversa complejidad. También se estudian los errores articulares, la calibración de las posiciones de referencia y los límites seguros de operación.
 
 ## 2. Objetivos
 
@@ -78,9 +60,12 @@ Esta identificación permite relacionar las instrucciones enviadas desde el prog
 
 **Tabla de identificación:**
 
+Para las referencias se va a usar la posicion de home como el punto de comparacion para las direcciones de los servomotores
+
 | Articulación | ID DYNAMIXEL | Referencia | Sentido positivo | Función |
 |---|---|---|---|---|
-| Base | [Dato] | [Dato] | [Dato] | Orientación del brazo |
+| Base | ID | Referemcia | Sentido positico | Funcion |
+| Base | [Dato] | [Dato] | [Dato] | Movimiento del primer eslabón |
 | Hombro | [Dato] | [Dato] | [Dato] | Movimiento del primer eslabón |
 | Codo | [Dato] | [Dato] | [Dato] | Movimiento del segundo eslabón |
 | Muñeca | [Dato] | [Dato] | [Dato] | Orientación del efector final |
