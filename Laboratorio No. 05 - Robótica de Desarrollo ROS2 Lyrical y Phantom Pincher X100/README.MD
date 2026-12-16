@@ -55,7 +55,6 @@ Para las referencias se va a usar la posicion de home como el punto de comparaci
 
 | Articulación | ID DYNAMIXEL | Referencia | Sentido positivo | Función |
 |---|---|---|---|---|
-| Base | ID | Refereencia | Sentido positivo | Funcion |
 | Base | 1 | AX-12A | Antihorario | Orientacion del resto del brazo |
 | Hombro | 2 | AX-12A | avanza hacia el soporte | Movimiento del segundo eslabón |
 | Codo | 3 | AX-12A | avanza hacia el soporte | Movimiento del tercer eslabón |
@@ -97,43 +96,37 @@ Sin embargo el mayor problema fue el home de la simulacion, en retrospectiva es 
 
 Ante esto se decidio pasar del GUI casi por completo, en vez de esto se paso a usar un archivo .py cuyo codigo se va a enviar en forma de .txt para ejecutar tanto este punto como los siguientes (ue existiera el desaparicion ocasional del cursor dentro del GUI, RViz2, VSC y demas tambien es un factor). 
 
+(linea de media noche)
+
 ### Actividad 5. Calibración de cero y error articular
 
 <div align="center">
-  <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.png" />
+  <img width="600" height="337"  alt="Ejemplo error" src="error.png" />
 </div>
 
 ### Actividad 6. Determinación de límites seguros
 
-Se determinan experimentalmente los rangos de operación seguros de cada articulación, evitando alcanzar los topes mecánicos del manipulador.
+Los limites establecidos se tomaron a partir de experimentación, esto se debe a que la simulación no era fiable para varios de ellos
 
-Los límites establecidos se incorporan al programa de control para impedir que se envíen posiciones fuera del rango permitido.
+| Articulación | Límite inferior | Límite superior |
+|---|---:|---|
+| Base | -125 | 110 | 
+| Hombro | -70 | 32 | 
+| Codo | -110 | 115 |
+| Muñeca | -80 | 82 |
+| Pinza | -55 | 40 |
 
-| Articulación | Límite inferior | Límite superior | Margen de seguridad |
-|---|---:|---:|---|
-| Base | [Dato] | [Dato] | [Dato] |
-| Hombro | [Dato] | [Dato] | [Dato] |
-| Codo | [Dato] | [Dato] | [Dato] |
-| Muñeca | [Dato] | [Dato] | [Dato] |
-| Pinza | [Dato] | [Dato] | [Dato] |
-
-Esta validación es fundamental para proteger los componentes mecánicos y garantizar que los movimientos programados puedan ejecutarse sin comprometer la integridad del robot.
+La base es la que mayor rango de movimiento tiene dado que en ultima instancia no va a ser dañada por sus propios movimientos, e incluso el eslabon que esta inmediatamente por encima de ella tampoco va a lastimarse debido a la altura que tiene la base respecto al resto del kit, para el hombro, codo y muñeca la justificacion para tener margenes ligeramente menores hacia el extremo negativo es cuestion de probabilidad, el punto en el que se opera con mayor frecuencia es al centro del kit, por lo que en caso de que haya un exceso los golpes van a ocurrir en esta direccion, es por esto que el codo tambien tiene el menor limite superior, dado que en caso de que se exceda el golpe en articulaciones superiores sera el mas potente.
 
 ### Actividad 7. Movimiento simultáneo
 
-Se implementa el movimiento simultáneo de las articulaciones del manipulador, enviando una configuración completa para que los diferentes servomotores realicen sus desplazamientos de manera coordinada.
-
-Se utilizan las cinco configuraciones propuestas en la guía del laboratorio:
+Se implementa el movimiento simultáneo de las articulaciones del manipulador, enviando una configuración completa para que los diferentes servomotores realicen sus desplazamientos de manera coordinada. Se utilizan las cinco configuraciones propuestas en la guía del laboratorio:
 
 1. (0, 0, 0, 0, 0).
 2. (25, 25, 20, -20, 0).
 3. (-35, 35, -30, 30, 0).
 4. (85, -20, 55, 25, 0).
 5. (80, -35, 55, -45, 0).
-
-Los primeros cuatro valores corresponden a las articulaciones del brazo y el quinto representa la posición de la pinza.
-
-Durante las pruebas se verifica que cada configuración respete los límites seguros previamente establecidos. Cuando alguna posición no resulta adecuada para el robot utilizado, se realiza la modificación correspondiente y se justifica el cambio.
 
 ### Actividad 8. Movimiento secuencial
 
