@@ -81,14 +81,20 @@ Para la medicion de las dimensiones del brazo se hicieron medidas directas sobre
 Se incluye la siguiente fotografia del motor para demostrar como se tomaron las medidas:
 
 <div align="center">
-  <img width="285" height="337" alt="aleramirezgo" alt="Posicion del robot, tomada del simulador" src="home.jpg" />
+  <img width="285" height="337"  alt="Posicion del robot, tomada del simulador" src="home.jpg" />
 </div>
 
 ### Actividad 4. Movimiento individual de articulaciones
 
 Es en este punto donde se empezaron a encontrar problemas, algunos nacidos de WSL, otros por la diferencia entre el modelo disponible para RViz2. 
 
-En primer lugar el ensamble del codigo no fue del todo confiable, gracias a la instalacion de VSC para Ubuntu 26.04 via WSL se logro obtener lo mas parecido a un navegador de archivos disponible para 
+En primer lugar el ensamble del codigo no fue del todo confiable, gracias a la instalacion de VSC para Ubuntu 26.04 via WSL se logro obtener lo mas parecido a un navegador de archivos disponible para crear, verificar y modificar los archivos, gracias a varios ciclos de comprobacion solo fue necesario reemplazar o reescribir el codigo dentro de los archios un par de veces despues de que se intentara poner en funcionamiento el brazo, pero de esta etapa del proyecto quedo el problema de que usar el visualizador RViz2 con una consola e iniciacion diferentes.
+
+Sin embargo el mayor problema fue el home de la simulacion, en retrospectiva es claro que esto se debia a que el modelo usado para la simulacion y el brazo real tienen el offset de 90 grados en la funcion del hombro de forma natural, pero solo vi esto tras una gran cantidad de tiempo intentando y fallando en arreglarlo. Gracias a este fallo no es posible usar las simulaciones de RViz2 para visualizar las posiiones reales.
+
+<div align="center">
+  <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.jpg" />
+</div>
 
 ### Actividad 5. Calibración de cero y error articular
 
