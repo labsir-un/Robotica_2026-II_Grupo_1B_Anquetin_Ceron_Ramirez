@@ -203,38 +203,6 @@ Se evalúa el modelo utilizando las cinco configuraciones de la actividad 7 y se
 
 Esta actividad permite comprobar si el modelo geométrico representa adecuadamente el comportamiento del manipulador.
 
-### Actividad 12. Cinemática inversa
-
-Se implementa un modelo de cinemática inversa capaz de determinar las posiciones articulares necesarias para alcanzar una ubicación cartesiana determinada.
-
-La función recibe las coordenadas:
-
-\[
-x,\ y,\ z,\ \theta
-\]
-
-Y calcula una configuración articular que permita alcanzar el punto solicitado.
-
-Durante el desarrollo se consideran las diferentes soluciones geométricas posibles, incluyendo las configuraciones de codo arriba y codo abajo.
-
-Adicionalmente, se incorporan validaciones para descartar soluciones que incumplan los límites articulares y para informar cuando una posición cartesiana no sea alcanzable.
-
-Cuando existen varias soluciones válidas, se selecciona aquella que representa el desplazamiento más conveniente respecto a la configuración articular actual.
-
-Se realizan al menos cinco pruebas con diferentes posiciones cartesianas para verificar el funcionamiento del algoritmo.
-
-### Actividad 13. Enseñanza y repetición de poses
-
-Se desarrolla un sistema de enseñanza que permite almacenar configuraciones articulares del robot y reproducirlas posteriormente.
-
-El funcionamiento consiste en desplazar el manipulador hasta una posición determinada, registrar sus valores articulares y asignarle un nombre para identificarla.
-
-Las poses se almacenan en un archivo YAML, permitiendo conservar la información incluso después de finalizar la ejecución del programa.
-
-El sistema contempla el almacenamiento de al menos ocho configuraciones, su reproducción en el orden registrado, la modificación del tiempo de transición entre posiciones y la posibilidad de detener la secuencia.
-
-Esta funcionalidad facilita la programación de movimientos repetitivos sin necesidad de introducir manualmente cada posición durante todas las ejecuciones.
-
 ### Actividad 14. Trazado de una figura
 
 Se implementa una trayectoria cartesiana para que el Phantom X Pincher X100 realice el trazado de una figura geométrica.
@@ -253,38 +221,15 @@ El trazado se realiza mediante [indicar si se utilizó un marcador físico o una
 
 Como actividad final se desarrolla una coreografía para el Phantom X Pincher X100, utilizando una de las composiciones musicales propuestas en la guía.
 
-**Canción seleccionada:** [Nombre de la canción].
+**Canción seleccionada:**  El gato bailando Chipi Chipi.
 
-La coreografía se programa mediante una secuencia de movimientos que involucra las cinco articulaciones del manipulador: base, hombro, codo, muñeca y pinza.
+En primer lugar se vio al gato baliar, y a partir de ahi se intento replicar como se movia el gato, sin embargo el programador no es buen bbaliarin, asi que se busco en su lugar tomar varios modelos de como baila el gato en las primeras porciones del video y mostrar eso.
 
-Los cambios de posición se sincronizan con momentos identificables de la canción, estableciendo una secuencia de movimientos que permite relacionar el comportamiento del robot con el ritmo musical.
+**Video:**
 
-Se verifica que la coreografía tenga una duración mínima de 45 segundos, comience y finalice en una posición segura y respete los límites articulares durante toda la ejecución.
+Como se menciona en el mismo varias de las actividades no se crearon o no son atractivas visualmente,  debido a esto no se incluyeron para reducir el largo del video.
 
-Una vez iniciada la secuencia, el programa debe ejecutarla de manera autónoma, sin intervención manual.
-
-## 6. Resultados
-
-En esta sección se presentan las evidencias obtenidas durante el desarrollo de las actividades del laboratorio.
-
-Se incluyen las mediciones geométricas, los registros de calibración, las gráficas de comportamiento articular, las trayectorias generadas y las pruebas realizadas tanto en RViz como en el robot físico.
-
-También se incorporan los resultados de los modelos de cinemática directa e inversa, junto con los videos que permiten verificar el funcionamiento de los programas desarrollados.
-
-**Evidencias del laboratorio:**
-
-- Identificación de motores y articulaciones.
-- Mediciones geométricas del manipulador.
-- Movimiento individual de articulaciones.
-- Calibración y análisis de errores.
-- Determinación de límites seguros.
-- Movimiento simultáneo y secuencial.
-- Interpolación de trayectorias.
-- Trayectoria sinusoidal.
-- Validación de cinemática directa e inversa.
-- Enseñanza y repetición de poses.
-- Trazado de figuras geométricas.
-- Coreografía robótica.
+Link: [PENDIENTE]
 
 ## 7. Conclusiones
 
