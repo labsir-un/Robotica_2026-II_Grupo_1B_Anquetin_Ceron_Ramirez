@@ -138,6 +138,14 @@ Se realiza una prueba de movimiento utilizando una de las configuraciones de la 
 4. Muñeca.
 5. Pinza.
 
+
+
+Configuración inicial: [-35.0, 30.0, -30.0, 30.0, 0.0]
+Configuración final:   [30.0, 20.0, 40.0, -15.0, 25.0]
+
+Tiempo secuencial:  4.88 s
+Tiempo simultáneo:  1.36 s
+
 El objetivo es observar cómo cambia el comportamiento del manipulador cuando los movimientos se ejecutan de manera consecutiva en lugar de realizarse simultáneamente.
 
 Se comparan ambos métodos considerando el tiempo de ejecución, la trayectoria descrita por el TCP y la suavidad del movimiento.
