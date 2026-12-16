@@ -93,8 +93,10 @@ En primer lugar el ensamble del codigo no fue del todo confiable, gracias a la i
 Sin embargo el mayor problema fue el home de la simulacion, en retrospectiva es claro que esto se debia a que el modelo usado para la simulacion y el brazo real tienen el offset de 90 grados en la funcion del hombro de forma natural, pero solo vi esto tras una gran cantidad de tiempo intentando y fallando en arreglarlo. Gracias a este fallo no es posible usar las simulaciones de RViz2 para visualizar las posiiones reales.
 
 <div align="center">
-  <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.jpg" />
+  <img width="600" height="337"  alt="Ejemplo Offset" src="EjemploOffset.png" />
 </div>
+
+Ante esto se decidio pasar del GUI casi por completo, en vez de esto se paso a usar un archivo .py cuyo codigo se va a enviar en forma de .txt para ejecutar tanto este punto como los siguientes (ue existiera el desaparicion ocasional del cursor dentro del GUI y RViz2 tambien es un factor). 
 
 ### Actividad 5. Calibración de cero y error articular
 
