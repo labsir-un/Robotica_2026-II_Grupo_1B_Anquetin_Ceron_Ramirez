@@ -142,17 +142,12 @@ Al comparar los resultados se puede observar que el tiempo simultaneo es menos e
 
 ### Actividad 9. Interpolación de trayectorias
 
-Se implementan dos métodos de interpolación para generar desplazamientos entre configuraciones articulares: interpolación lineal e interpolación cúbica o quíntica.
-
-La interpolación lineal permite calcular posiciones intermedias mediante una variación proporcional al tiempo. Por otra parte, la interpolación polinómica permite controlar las condiciones de velocidad y aceleración, favoreciendo movimientos más suaves.
-
-Se utilizan ambos métodos para desplazar el robot entre dos configuraciones suficientemente separadas, respetando los límites articulares durante toda la trayectoria.
-
-Finalmente, se generan gráficas de posición angular en función del tiempo para comparar el comportamiento de los métodos implementados.
+Durante esta actividad se compara dos métodos de interpolación de trayectorias articulares entre si: la interpolación lineal y la interpolación quíntica. Para ello se mueve el robot desde una posición inicial hasta una posición final utilizando ambos métodos y registra las posiciones deseadas y medidas de cada articulación. El objetivo de la actividad es analizar las diferencias entre ambos métodos y evaluar cuál proporciona un movimiento más suave y controlado. La interpolación lineal mantiene una variación constante de posición, mientras que la quíntica permite transiciones más suaves al inicio y al final del recorrido, reduciendo el jerk que experimenta el robot y la deformación que esto implica al niel del eje de los motores.
 
 ### Actividad 10. Trayectoria sinusoidal de una articulación
 
-La articulacion elegida para las pruebas del sistema son 
+La articulación elegida para las pruebas del sistema fue la base, dado que esta es la articulación que soporta la mayor cantidad de masa
+
 
 ### Actividad 11. Cinemática directa
 
