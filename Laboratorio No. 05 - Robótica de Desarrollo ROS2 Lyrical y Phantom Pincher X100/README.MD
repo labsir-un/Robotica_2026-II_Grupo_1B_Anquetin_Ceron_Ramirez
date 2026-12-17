@@ -138,11 +138,7 @@ Esto en aras de ser mas realista para lo que seria las operaciones normales de u
 Tiempo secuencial:  4.88 s
 Tiempo simultáneo:  1.36 s
 
-El objetivo es observar cómo cambia el comportamiento del manipulador cuando los movimientos se ejecutan de manera consecutiva en lugar de realizarse simultáneamente.
-
-Se comparan ambos métodos considerando el tiempo de ejecución, la trayectoria descrita por el TCP y la suavidad del movimiento.
-
-Esta comparación permite comprender las diferencias entre una estrategia de control coordinada y una estrategia basada en movimientos independientes.
+Al comparar los resultados se puede observar que el tiempo simultaneo es menos estable dado que todas las articulaciones se mueven a la vez, pero como se estan moviendo en direcciones conrarias entre si (base respecto a hombro y codo respecto a muñeca) la inercia se cancela en cierta medida. Esta es una paarticularidad de la eleccion de configuraciones usadas y no puede garantizarse
 
 ### Actividad 9. Interpolación de trayectorias
 
