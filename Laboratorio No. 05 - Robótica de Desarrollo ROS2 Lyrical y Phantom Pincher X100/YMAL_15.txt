@@ -1,0 +1,93 @@
+
+# Configuración general de la coreografía
+tiempo_transicion: 1.55
+metodo: quintica
+
+# Secuencia de movimientos
+# Orden: [waist, shoulder, elbow, wrist, gripper]
+
+poses:
+
+  # SALUDO
+  - nombre: "Posición inicial - Saludo"
+    angulos_deg: [0, 0, 0, 0, 0]
+    duracion: 1.5
+
+  - nombre: "Saludo 1"
+    angulos_deg: [0, 30, -30, 30, 0]
+    duracion: 1.5
+
+  - nombre: "Saludo 2"
+    angulos_deg: [0, -30, 30, -30, 0]
+    duracion: 1.5
+
+  - nombre: "Saludo 3"
+    angulos_deg: [0, 30, -30, 30, 0]
+    duracion: 1.5
+
+  - nombre: "Saludo 4"
+    angulos_deg: [0, -30, 30, -30, 0]
+    duracion: 1.5
+
+  - nombre: "Saludo 5"
+    angulos_deg: [0, 0, 0, 0, 0]
+    duracion: 1.5
+
+  # MORDIDA
+  - nombre: "Posición inicial - Mordida"
+    angulos_deg: [30, 30, 30, 0, -35]
+    duracion: 0.8
+
+  - nombre: "Mordida 1"
+    angulos_deg: [30, 31, 31, 0, 35]
+    duracion: 0.8
+
+  - nombre: "Mordida 2"
+    angulos_deg: [30, 31, 31, 0, -35]
+    duracion: 0.8
+
+  - nombre: "Mordida 3"
+    angulos_deg: [30, 31, 31, 0, 35]
+    duracion: 0.8
+
+  - nombre: "Mordida 4"
+    angulos_deg: [30, 31, 31, 0, -35]
+    duracion: 0.8
+
+  - nombre: "Mordida 5"
+    angulos_deg: [30, 31, 31, 0, 35]
+    duracion: 0.8
+
+  - nombre: "Mordida 6"
+    angulos_deg: [30, 31, 31, 0, -35]
+    duracion: 0.8
+
+  - nombre: "Mordida 7"
+    angulos_deg: [30, 31, 31, 0, 35]
+    duracion: 0.8
+
+  # ASENTIMIENTO
+  - nombre: "Asentimiento inicio"
+    angulos_deg: [30, 31, 31, 20, 35]
+    duracion: 0.8
+
+  - nombre: "Asentimiento 1"
+    angulos_deg: [30, 31, 31, -20, 35]
+    duracion: 0.8
+
+  - nombre: "Asentimiento 2"
+    angulos_deg: [30, 31, 31, 20, 35]
+    duracion: 0.8
+
+  - nombre: "Asentimiento 3"
+    angulos_deg: [30, 31, 31, -20, 35]
+    duracion: 0.8
+
+  - nombre: "Asentimiento 4"
+    angulos_deg: [30, 31, 31, 0, 35]
+    duracion: 0.8
+
+  # REGRESO A HOME
+  - nombre: "Posición final - HOME"
+    angulos_deg: [30, 0, 0, 0, 0]
+    duracion: 0.6

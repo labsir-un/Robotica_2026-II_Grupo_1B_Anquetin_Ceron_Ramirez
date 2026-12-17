@@ -1,0 +1,96 @@
+
+# ==============================================================================
+# ACTIVIDAD 14: Trazado de figuras mediante cinematica inversa
+# Coordenadas cartesianas expresadas en metros
+# Orden de los puntos: [x, y]
+# ==============================================================================
+
+# Configuracion general
+z_dibujo: 0.115
+z_seguro: 0.155
+
+# Orientacion del marcador
+theta_deg: -44.0
+gripper_deg: -10.0
+
+# Tiempo de movimiento entre puntos
+duracion_paso: 0.25
+
+# Centro de referencia de las figuras: (0.170, 0.060)
+# Radio aproximado: 0.030 m (3 cm)
+
+figuras:
+
+  # --------------------------------------------------------------------------
+  # TRIANGULO EQUILATERO - RADIO 3 cm
+  # --------------------------------------------------------------------------
+  triangulo:
+    pasos_segmento: 10
+    puntos:
+      - x: 0.170
+        y: 0.090
+
+      - x: 0.144
+        y: 0.045
+
+      - x: 0.196
+        y: 0.045
+
+      - x: 0.170
+        y: 0.090
+
+
+  # --------------------------------------------------------------------------
+  # CUADRADO - RADIO CIRCUNSCRITO 3 cm
+  # --------------------------------------------------------------------------
+  cuadrado:
+    pasos_segmento: 10
+    puntos:
+      - x: 0.191
+        y: 0.081
+
+      - x: 0.149
+        y: 0.081
+
+      - x: 0.149
+        y: 0.039
+
+      - x: 0.191
+        y: 0.039
+
+      - x: 0.191
+        y: 0.081
+
+
+  # --------------------------------------------------------------------------
+  # CIRCULO APROXIMADO MEDIANTE PUNTOS - RADIO 3 cm
+  # --------------------------------------------------------------------------
+  circulo:
+    pasos_segmento: 5
+    puntos:
+      - x: 0.200
+        y: 0.060
+
+      - x: 0.191
+        y: 0.081
+
+      - x: 0.170
+        y: 0.090
+
+      - x: 0.149
+        y: 0.081
+
+      - x: 0.140
+        y: 0.060
+
+      - x: 0.149
+        y: 0.039
+
+      - x: 0.170
+        y: 0.030
+
+      - x: 0.191
+        y: 0.039
+
+      - x: 0.200
+        y: 0.060
