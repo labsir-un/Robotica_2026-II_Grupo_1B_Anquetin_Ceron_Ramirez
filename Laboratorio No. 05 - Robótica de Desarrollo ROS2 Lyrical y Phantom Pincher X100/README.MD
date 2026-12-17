@@ -161,23 +161,13 @@ La articulación elegida para las pruebas del sistema fue la base, dado que esta
 
 mediante el método de Denavit-Hartenberg (DH). Para ello, define la función matriz_dh(), que construye las matrices de transformación homogénea a partir de los parámetros geométricos de cada articulación: longitud, desplazamiento y ángulos de rotación.
 
-La función cinematica_directa() recibe los cuatro ángulos articulares en grados, los convierte a radianes y calcula las matrices de transformación de cada eslabón. Posteriormente, las multiplica para obtener la transformación total del robot, de la cual se extraen las coordenadas cartesianas \(x\), \(y\) y \(z\) del extremo del brazo, expresadas en metros.
+La función cinematica_directa() recibe los cuatro ángulos articulares en grados, los convierte a radianes y calcula las matrices de transformación de cada eslabón. Posteriormente, las multiplica para obtener la transformación total del robot, de la cual se extraen las coordenadas cartesianas \(x\), \(y\) y \(z\) del extremo del brazo.
 
 Finalmente, el código calcula la orientación del extremo del robot mediante los ángulos de Euler Roll, Pitch y Yaw, expresados en grados. Como resultado, se obtiene la posición y orientación del efector final, además de la matriz de transformación total \(T\), que representa la configuración espacial del robot para los ángulos articulares ingresados.
 
 ### Actividad 14. Trazado de una figura
 
-Se implementa una trayectoria cartesiana para que el Phantom X Pincher X100 realice el trazado de una figura geométrica.
-
-La figura seleccionada es **[indicar triángulo, cuadrado, círculo o iniciales del equipo]**.
-
-Para construir la trayectoria se definen diferentes puntos en el espacio cartesiano que representan los vértices o posiciones intermedias de la figura.
-
-Posteriormente, se utiliza el modelo de cinemática inversa para transformar cada punto cartesiano en una configuración articular válida.
-
-El robot ejecuta la secuencia de movimientos procurando mantener una trayectoria continua y respetar los límites seguros de operación.
-
-El trazado se realiza mediante [indicar si se utilizó un marcador físico o una representación virtual en RViz].
+Para este punto se sacaron las trayectorias en un archivo yaml. colocando múltiples puntos en coordenadas para formar las 3 figuras para que el archivo pyhton los recolecte y use, creando la figura determinada según lo que se coloque en la consola.
 
 ### Actividad 15. Reto final: coreografía robótica
 
