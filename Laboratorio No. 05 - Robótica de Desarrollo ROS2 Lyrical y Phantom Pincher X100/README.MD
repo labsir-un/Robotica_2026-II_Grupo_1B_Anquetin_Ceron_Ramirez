@@ -145,7 +145,7 @@ Al comparar los resultados se puede observar que el tiempo simultaneo es menos e
 Durante esta actividad se compara dos métodos de interpolación de trayectorias articulares entre si: la interpolación lineal y la interpolación quíntica. Para ello se mueve el robot desde una posición inicial hasta una posición final utilizando ambos métodos y registra las posiciones deseadas y medidas de cada articulación. El objetivo de la actividad es analizar las diferencias entre ambos métodos y evaluar cuál proporciona un movimiento más suave y controlado. La interpolación lineal mantiene una variación constante de posición, mientras que la quíntica permite transiciones más suaves al inicio y al final del recorrido, reduciendo el jerk que experimenta el robot y la deformación que esto implica al niel del eje de los motores.
 
 <div align="center">
-  <img width="600" height="337"  alt="Ejemplo error" src="interpolacion.png" />
+  <img width="600" height="337"  alt="Ejemplo error" src="interpolaciones.png" />
 </div>
 
 
@@ -159,25 +159,11 @@ La articulación elegida para las pruebas del sistema fue la base, dado que esta
 
 ### Actividad 11. Cinemática directa
 
-Se desarrolla el modelo matemático de cinemática directa del Phantom X Pincher X100 utilizando la convención de Denavit-Hartenberg.
+mediante el método de Denavit-Hartenberg (DH). Para ello, define la función matriz_dh(), que construye las matrices de transformación homogénea a partir de los parámetros geométricos de cada articulación: longitud, desplazamiento y ángulos de rotación.
 
-A partir de los parámetros geométricos del robot se construyen las matrices de transformación homogénea correspondientes a cada articulación. Mediante la multiplicación de estas matrices se obtiene la transformación entre la base del manipulador y el TCP.
+La función cinematica_directa() recibe los cuatro ángulos articulares en grados, los convierte a radianes y calcula las matrices de transformación de cada eslabón. Posteriormente, las multiplica para obtener la transformación total del robot, de la cual se extraen las coordenadas cartesianas \(x\), \(y\) y \(z\) del extremo del brazo, expresadas en metros.
 
-El modelo recibe las posiciones articulares:
-
-\[
-q_1,\ q_2,\ q_3,\ q_4
-\]
-
-Y calcula la posición y orientación del efector final:
-
-\[
-x,\ y,\ z,\ roll,\ pitch,\ yaw
-\]
-
-Se evalúa el modelo utilizando las cinco configuraciones de la actividad 7 y se comparan los resultados matemáticos con las posiciones observadas en RViz.
-
-Esta actividad permite comprobar si el modelo geométrico representa adecuadamente el comportamiento del manipulador.
+Finalmente, el código calcula la orientación del extremo del robot mediante los ángulos de Euler Roll, Pitch y Yaw, expresados en grados. Como resultado, se obtiene la posición y orientación del efector final, además de la matriz de transformación total \(T\), que representa la configuración espacial del robot para los ángulos articulares ingresados.
 
 ### Actividad 14. Trazado de una figura
 
