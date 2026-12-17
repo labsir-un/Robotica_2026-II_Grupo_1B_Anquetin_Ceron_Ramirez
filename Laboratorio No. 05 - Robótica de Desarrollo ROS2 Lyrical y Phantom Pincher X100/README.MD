@@ -96,8 +96,6 @@ Sin embargo el mayor problema fue el home de la simulacion, en retrospectiva es 
 
 Ante esto se decidio pasar del GUI casi por completo, en vez de esto se paso a usar un archivo .py cuyo codigo se va a enviar en forma de .txt para ejecutar tanto este punto como los siguientes (ue existiera el desaparicion ocasional del cursor dentro del GUI, RViz2, VSC y demas tambien es un factor). 
 
-(linea de media noche)
-
 ### Actividad 5. Calibración de cero y error articular
 
 <div align="center">
@@ -130,18 +128,12 @@ Se implementa el movimiento simultáneo de las articulaciones del manipulador, e
 
 ### Actividad 8. Movimiento secuencial
 
-Se realiza una prueba de movimiento utilizando una de las configuraciones de la actividad anterior, pero esta vez las articulaciones se desplazan individualmente siguiendo un orden determinado:
-
-1. Base.
-2. Hombro.
-3. Codo.
-4. Muñeca.
-5. Pinza.
-
-
+Se realiza una prueba de movimiento utilizando 2 configuraciones diferentes:
 
 Configuración inicial: [-35.0, 30.0, -30.0, 30.0, 0.0]
 Configuración final:   [30.0, 20.0, 40.0, -15.0, 25.0]
+
+Esto en aras de ser mas realista para lo que seria las operaciones normales de un robot, la primera prueba sera con el cambio de movimientos siendo simultaneo, después regresara a la posición inicial (NO a home) y se desplazara un movimiento a la vez en este orden: Base, hombro, codo, muñeca y pinza.
 
 Tiempo secuencial:  4.88 s
 Tiempo simultáneo:  1.36 s
@@ -164,24 +156,7 @@ Finalmente, se generan gráficas de posición angular en función del tiempo par
 
 ### Actividad 10. Trayectoria sinusoidal de una articulación
 
-Se selecciona una articulación del manipulador para generar un movimiento periódico mediante una función sinusoidal:
-
-\[
-q(t)=q_0+A\sin(2\pi ft)
-\]
-
-Donde:
-
-- \(q_0\) representa la posición central del movimiento.
-- \(A\) corresponde a la amplitud de oscilación.
-- \(f\) representa la frecuencia.
-- \(t\) corresponde al tiempo.
-
-Se realizan cuatro pruebas combinando dos amplitudes y dos frecuencias diferentes. Los parámetros se seleccionan de manera que la trayectoria permanezca dentro de los límites seguros de la articulación.
-
-Para cada prueba se comparan las posiciones deseadas y medidas, calculando el error máximo y el error cuadrático medio.
-
-Este procedimiento permite analizar cómo influyen la amplitud y la frecuencia en la respuesta del servomotor.
+La articulacion elegida para las pruebas del sistema son 
 
 ### Actividad 11. Cinemática directa
 
