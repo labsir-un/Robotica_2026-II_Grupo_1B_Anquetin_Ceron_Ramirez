@@ -1,4 +1,4 @@
-# Etapa 3 – Ensamblaje colaborativo con PhantomX Pincher X100 (P3)
+# Proyecto Final Robotica 2026-2: Ensamblaje
 
 ## Introduccion.
 
