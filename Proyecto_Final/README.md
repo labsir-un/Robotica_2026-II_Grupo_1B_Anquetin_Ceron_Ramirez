@@ -307,7 +307,7 @@ Con la base del PhantomX Pincher ubicada en la parte superior de la imagen apunt
 
 | Parámetro | Valor actual | Descripción |
 |---|---|---|
-| `L1_m`, `L2_m`, `L3_m`, `L4_m` | `0.137, 0.105, 0.105, 0.108` | Longitudes cinemáticas medidas del AX-12A |
+| `L1_m`, `L2_m`, `L3_m`, `L4_m` | `0.137, 0.105, 0.105, 0.108` | Longitudes cinemáticas medidas del AX-12A (en metros) |
 | `limits_*_deg` | `[-125,110]`, `[-70,52]`, `[-110,115]`, `[-80,82]`, `[-55,55]` | Límites articulares seguros anti-overload (`shoulder ≤ 52°`) |
 | `offsets_cero_deg` | `[0.12, 0.14, 0.20, -0.32, 0.25]` | Corrección de cero calibrada (Lab 5) |
 | `approach_strategy` / `ik_elbow_mode` / `preferred_pitch_deg` | `"top_down"` / `"arriba"` / `-85.0°` | Aproximación vertical limpia por arriba (rango pitch `[-90°, -40°]`) |
@@ -330,7 +330,7 @@ Con la base del PhantomX Pincher ubicada en la parte superior de la imagen apunt
 ## 6. Requisitos y compilación
 
 ### Dependencias
-- **ROS 2 Lyrical Luth** (`/opt/ros/lyrical/setup.bash`) en Ubuntu 26.04 (nativo o WSL2).
+- **ROS 2 Lyrical Luth** (`/opt/ros/lyrical/setup.bash`) en Ubuntu 26.04 en WSL 2.
 - Underlay compilado en `~/ros2_lyrical/phantom_ws` (`pincher_control` y `pincher_description`).
 - Paquetes Python/ROS: `rclpy`, `cv_bridge`, `opencv-python`, `numpy`, `PyQt6`, `pytest` (opcionales: `ultralytics` para YOLOv8 y `ros-lyrical-moveit` para MoveIt 2).
 
