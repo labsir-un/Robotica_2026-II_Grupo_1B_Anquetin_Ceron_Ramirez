@@ -4,7 +4,7 @@
 
 El culmen de los conocimientos recibidos en esta clase implica tomar los robots disponibles para esta clase y desarrollar soluciones para problemas prácticos que requieran trabajo coordinado entre varias maquinas, o al menos la suposición del mismo, en este caso dicha tarea es el ensamblaje de componentes para crear un conjunto mas grande y de mayor utilidad practica Dentro de esta operación, el PhantomX Pincher X100 cumple la función de tomar y presentar codos de PVC para tuberias de 1/2 pugada, para ensamblarlos con un segmento de dichas tuberias.
 
-La participación del P3 busca proporcionar una sujeción estable y una referencia de posicionamiento para facilitar el acoplamiento de los componentes. Su operación debe coordinarse con el Motoman MH6, respetando las condiciones de seguridad y las autorizaciones de movimiento de la estación.
+La participación del Phantom  busca proporcionar una sujeción estable y una referencia de posicionamiento para facilitar el acoplamiento de los componentes. Su operación debe coordinarse con el Motoman MH6, respetando las condiciones de seguridad y las autorizaciones de movimiento de la estación.
 
 ## 2. Objetivo y alcance del PhantomX Pincher X100
 
@@ -544,5 +544,10 @@ Al ejecutar ciclos o pulsar **`Capturar Evidencia`** / **`Exportar CSV`**, se gu
   - La homografía actual usa parámetros nominales (`px_center_u = 280`, `20 px/cm`) que pueden diferir de la proyección real de la cámara (en pruebas reales el eje del brazo en `SCAN` se ha medido en `u ≈ 292–304 px`, y la diferencia de `50 mm` entre fondos de colores en `-20 mm` y el fondo blanco en `-70 mm` introduce paralaje radial).
   - Para calibrar con precisión física real: mide 4 puntos de correspondencia `(u, v) ↔ (X_cm, Y_cm)` con el TCP del robot (usando `Torque OFF` y la lectura `TCP (Lab 5)` en la HMI) y verifica la altura real de agarre `z_codo_pick_cm` (respetando siempre el límite de seguridad `-20 mm` en fondos de colores y `-70 mm` en fondo blanco).
 
+## 11. Demostracion
+
+Siguiendo los pasos y entrenamiento demostrados en las secciones anteriores se logro llevar al manipulador a un punto de funcionalidad cercano al ideal para el encaje, llevando el tubo y el manipulador a posiciones cercanas e incluso conectando ambas partes a pesar de la dificultad creada accidentalmente por no tener el tubo de PVC en una posición constante, dichos resultados aparecen en el siguiente video.
 
 Link: https://drive.google.com/drive/folders/1Swx4lGU7WxLesfmbYWZDYOTk0FZAn1lp?usp=drive_link
+
+Nota: Actualizar con link de youtube cuando este listo, el video pertinente para este repositorio es Proyecto Final etapa 3_2.mp4
