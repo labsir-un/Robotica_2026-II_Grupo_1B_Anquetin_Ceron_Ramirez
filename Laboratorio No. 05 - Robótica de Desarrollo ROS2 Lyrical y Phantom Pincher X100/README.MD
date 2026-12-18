@@ -181,7 +181,7 @@ En primer lugar se vio al gato baliar, y a partir de ahi se intento replicar com
 
 Como se menciona en el mismo varias de las actividades no se crearon o no son atractivas visualmente,  debido a esto no se incluyeron para reducir el largo del video.
 
-Link: [PENDIENTE]
+Link: https://youtu.be/NxKkFsjtO54
 
 ## 7. Conclusiones
 
