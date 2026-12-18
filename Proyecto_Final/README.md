@@ -17,11 +17,11 @@ El PhantomX Pincher X100 funciona como un manipulador auxiliar de sujeción y po
 5. Acercarce y corresponder la fuerza de insercion hasta que el tubo y union esten ensamblados.
 6. Retirarse de la zona de inserción o garantizar una separación segura antes de habilitar el movimiento del Motoman MH6.
 
-**Restricción mecánica fundamental:** el Pincher no debe soportar directamente la fuerza principal de inserción. Esta carga debe ser absorbida por el fixture o útil mecánico, evitando transmitir esfuerzos excesivos a los servomotores, las articulaciones, el entorno y la estructura del manipulador.
+**Restricción mecánica fundamental:** el Pincher no debe soportar directamente la fuerza principal de inserción. Esta carga debe ser absorbida por el encaje o algo mas que disipe la fuerza para evitar daños al manipulador por exceso de torque o esfuerzos para actuadores y/o estructura.
 
 ## 3. Arquitectura del sistema
 
-Dentro del entorno creado por WSL este workspace actua como un overlady sobre `~/ros2_lyrical/phantom_ws` (underlay base que provee `pincher_control` con `control_servo.py`, `dynamixel_profiles.py`, `ax12a.yaml` y `pincher_system.launch.py`, además de `pincher_description` con `robot.xacro`, mallas STL y `pincher.rviz`), permitiendo el uso de piezas de software que ya han demostrado su presicion y utilidad preciamente, la organizacion resultante se puede ver en este diagrama de flujo:
+Dentro del entorno creado por WSL este workspace actua como un overlay sobre `~/ros2_lyrical/phantom_ws` (underlay base que provee `pincher_control` con `control_servo.py`, `dynamixel_profiles.py`, `ax12a.yaml` y `pincher_system.launch.py`, además de `pincher_description` con `robot.xacro`, mallas STL y `pincher.rviz`), permitiendo el uso de piezas de software que ya han demostrado su presicion y utilidad previamente, la organizacion resultante se puede ver en este diagrama de flujo:
 
 ```mermaid
 flowchart LR
@@ -42,6 +42,8 @@ flowchart LR
 ---
 
 ## 2. Estructura del workspace
+
+Este workspace reúne los archivos de configuración, lanzamiento, pruebas automatizadas y evidencias experimentales, permitiendo mantener una organización modular, facilitar la integración de los subsistemas y documentar los resultados de la estación em tiempo real, enviando los datos al computador para su visualización directa.
 
 ```text
 ros2_lyrical/
@@ -97,6 +99,8 @@ ros2_lyrical/
 ---
 
 ## 3. Documentación por paquete
+
+A continuacion se describen los paquetes que conforman el software utilizado para esta parte de la etapa 3, explicando sus principales funcionalidades, componentes y responsabilidades dentro del sistema. Se presenta el funcionamiento de los módulos de visión artificial, cinemática y coordinación del ensamble, interfaz HMI y configuración opcional de MoveIt 2, destacando cómo se integran para realizar la detección y clasificación de piezas PVC, controlar los movimientos del PhantomX Pincher, ejecutar las secuencias de ensamble y supervisar el proceso mediante herramientas de visualización, seguridad y registro de evidencias.
 
 ### 3.1 `pincher_vision`
 
@@ -327,7 +331,9 @@ Con la base del PhantomX Pincher ubicada en la parte superior de la imagen apunt
 
 ---
 
-## 6. Requisitos y compilación
+## 6. Requisitos y compilación para funcionamiento del sistema
+
+Con la informacion dada en secciones anteriores ya se tiene una base para el paso a la activacion del robot.
 
 ### Dependencias
 - **ROS 2 Lyrical Luth** (`/opt/ros/lyrical/setup.bash`) en Ubuntu 26.04 en WSL 2.
@@ -346,7 +352,7 @@ source install/local_setup.bash
 
 ---
 
-## 7. Modos de ejecución y argumentos de lanzamiento
+## 7. Implementacion fisica
 
 > **Importante — Por qué el launch sin argumentos corre solo en simulación:** `pvc_assembly_system.launch.py` tiene `use_hardware:=false` por defecto. Si lo lanzas sin argumentos, `control_servo` no abre el puerto serial ni envía `Torque Enable = 1` a los AX-12A físicos. Para operar el robot real debes pasar explícitamente **`use_hardware:=true`** y usar `local_setup.bash` en los dos workspaces para respetar el orden del overlay.
 
