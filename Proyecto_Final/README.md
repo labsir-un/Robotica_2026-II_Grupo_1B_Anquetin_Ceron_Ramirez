@@ -548,6 +548,4 @@ Al ejecutar ciclos o pulsar **`Capturar Evidencia`** / **`Exportar CSV`**, se gu
 
 Siguiendo los pasos y entrenamiento demostrados en las secciones anteriores se logro llevar al manipulador a un punto de funcionalidad cercano al ideal para el encaje, llevando el tubo y el manipulador a posiciones cercanas e incluso conectando ambas partes a pesar de la dificultad creada accidentalmente por no tener el tubo de PVC en una posición constante, dichos resultados aparecen en el siguiente video.
 
-Link: https://drive.google.com/drive/folders/1Swx4lGU7WxLesfmbYWZDYOTk0FZAn1lp?usp=drive_link
-
-Nota: Actualizar con link de youtube cuando este listo, el video pertinente para este repositorio es Proyecto Final etapa 3_2.mp4
+Link: https://youtu.be/_o2ImPN592M
